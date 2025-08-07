@@ -1,0 +1,6 @@
+[2023-10-27 15:30:12] - Compte 12345 - Type: DEPOT - Montant: 250.00
+[2023-10-27 15:32:45] - Compte 12345 - Type: RETRAIT - Montant: 50.00
+[2023-10-27 15:35:01] - Compte 67890 - Type: DEPOT - Montant: 1000.00
+[2023-10-27 15:36:20] - Compte 12345 - Type: RETRAIT - Montant: 75.50
+[2023-10-27 15:38:11] - Compte 11223 - Type: DEPOT - Montant: 50.00
+[2025-08-03 12:16:29] - Compte 12345 - Type: DEPOT - Montant: 1000.00
